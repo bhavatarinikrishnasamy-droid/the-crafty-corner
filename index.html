@@ -1,0 +1,547 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Crafty Corner | Handmade with Love</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <a href="#home" class="logo">The Crafty <span>Corner</span> 💗</a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#shop">Shop</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#custom-order">Custom Order</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#custom-order" class="nav-button">Order Now</a>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">WELCOME TO THE CRAFTY CORNER</p>
+
+        <h1>Little Things,<br>Made with Love. 💗</h1>
+
+        <p>
+            Handmade gifts and beautiful creations made specially
+            for your special moments.
+        </p>
+
+        <a href="#shop" class="main-button">Explore Our Collection</a>
+    </div>
+
+    <div class="hero-decoration">🌷 🎀 🌸</div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section" id="categories">
+    <div class="section-heading">
+        <p class="eyebrow">EXPLORE</p>
+        <h2>Our Categories</h2>
+        <p>Find something special for every occasion.</p>
+    </div>
+
+    <div class="category-grid">
+        <a href="#satin" class="category-card">🌹<span>Satin Bouquets</span></a>
+        <a href="#pipe-bouquets" class="category-card">🌷<span>Pipe Cleaner Bouquets</span></a>
+        <a href="#keychains" class="category-card">🧸<span>Keychains</span></a>
+        <a href="#photo-frames" class="category-card">🖼️<span>Photo Frames</span></a>
+        <a href="#chocolate" class="category-card">🍫<span>Chocolate Bouquets</span></a>
+        <a href="#birthday" class="category-card">💌<span>Birthday Cards</span></a>
+        <a href="#hampers" class="category-card">🎁<span>Gift Hampers</span></a>
+        <a href="#hair" class="category-card">🎀<span>Hair Accessories</span></a>
+        <a href="#polaroid" class="category-card">📸<span>Polaroid Photo Bouquets</span></a>
+    </div>
+</section>
+
+<!-- SHOP -->
+<section class="section shop-section" id="shop">
+    <div class="section-heading">
+        <p class="eyebrow">HANDMADE COLLECTION</p>
+        <h2>Our Little Creations</h2>
+        <p>Choose your favourite handmade gift.</p>
+    </div>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="productSearch"
+            placeholder="Search your favourite products..."
+            oninput="searchProducts()"
+        >
+    </div>
+
+    <!-- SATIN BOUQUETS -->
+    <div class="product-category" id="satin">
+        <h3>🌹 Satin Bouquets</h3>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="images/satin-bouquets/4-Rose.jpeg" alt="4 Rose Bouquet">
+                <h4>4 Rose Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('4 Rose Bouquet')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/satin-bouquets/6-Rose.jpeg" alt="6 Rose Bouquet">
+                <h4>6 Rose Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('6 Rose Bouquet')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/satin-bouquets/8-Rose.jpeg" alt="8 Rose Bouquet">
+                <h4>8 Rose Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('8 Rose Bouquet')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/satin-bouquets/10-Rose.png" alt="10 Rose Bouquet">
+                <h4>10 Rose Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('10 Rose Bouquet')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/satin-bouquets/Sunflower.jpeg" alt="Sunflower Bouquet">
+                <h4>Sunflower Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Sunflower Bouquet')">Order on WhatsApp</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- PIPE CLEANER BOUQUETS -->
+    <div class="product-category" id="pipe-bouquets">
+        <h3>🌷 Pipe Cleaner Bouquets</h3>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="images/pipe-cleaner-bouquets/Rose.jpeg" alt="Rose Bouquet">
+                <h4>Rose Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Pipe Cleaner Rose Bouquet')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/pipe-cleaner-bouquets/Sunflower.jpeg" alt="Sunflower Bouquet">
+                <h4>Sunflower Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Pipe Cleaner Sunflower Bouquet')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/pipe-cleaner-bouquets/Daisy.jpeg" alt="Daisy Bouquet">
+                <h4>Daisy Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Pipe Cleaner Daisy Bouquet')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/pipe-cleaner-bouquets/Tulip.jpeg" alt="Tulip Bouquet">
+                <h4>Tulip Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Pipe Cleaner Tulip Bouquet')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/pipe-cleaner-bouquets/Small flower.jpeg" alt="Small Flower">
+                <h4>Small Flower</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Small Flower')">Order on WhatsApp</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- KEYCHAINS -->
+    <div class="product-category" id="keychains">
+        <h3>🧸 Pipe Cleaner Keychains</h3>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="images/pipe-cleaner-keychains/Sunflower.jpeg" alt="Sunflower Keychain">
+                <h4>Sunflower Keychain</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Sunflower Keychain')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/pipe-cleaner-keychains/Daisy.jpeg" alt="Daisy Keychain">
+                <h4>Daisy Keychain</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Daisy Keychain')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/pipe-cleaner-keychains/Tulip.jpeg" alt="Tulip Keychain">
+                <h4>Tulip Keychain</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Tulip Keychain')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/pipe-cleaner-keychains/Rose.jpeg" alt="Rose Keychain">
+                <h4>Rose Keychain</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Rose Keychain')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/pipe-cleaner-keychains/Rainbow.jpeg" alt="Pastel Rainbow Keychain">
+                <h4>Pastel Rainbow Keychain</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Pastel Rainbow Keychain')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/pipe-cleaner-keychains/Teddy.jpeg" alt="Teddy Keychain">
+                <h4>Teddy Keychain</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Teddy Keychain')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/pipe-cleaner-keychains/Cherry.jpeg" alt="Cherry Keychain">
+                <h4>Cherry Keychain</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Cherry Keychain')">Order on WhatsApp</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- PHOTO FRAMES -->
+    <div class="product-category" id="photo-frames">
+        <h3>🖼️ Photo Frames</h3>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="images/photo-frames/Mini-Polaroid.jpeg" alt="Mini Polaroid Frame">
+                <h4>Mini Polaroid Frame</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Mini Polaroid Frame')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/photo-frames/Vintage-Collage.jpeg" alt="Vintage Collage">
+                <h4>Vintage Collage Frame</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Vintage Collage Frame')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/photo-frames/Floral-Mini.jpeg" alt="Floral Mini Frame">
+                <h4>Floral Mini Frame</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Floral Mini Frame')">Order on WhatsApp</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CHOCOLATE BOUQUETS -->
+    <div class="product-category" id="chocolate">
+        <h3>🍫 Chocolate Bouquets</h3>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="images/chocolate-bouquets/Dairy-Milk.jpeg" alt="Dairy Milk Bouquet">
+                <h4>Dairy Milk Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Dairy Milk Bouquet')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/chocolate-bouquets/Chocolate-Rose.jpeg" alt="Chocolate Rose">
+                <h4>Chocolate Rose Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Chocolate Rose Bouquet')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/chocolate-bouquets/KitKat.jpeg" alt="KitKat Bouquet">
+                <h4>KitKat Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('KitKat Bouquet')">Order on WhatsApp</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- BIRTHDAY CARDS -->
+    <div class="product-category" id="birthday">
+        <h3>💌 Birthday Cards</h3>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="images/birthday-cards/Photo-Birthday-Card.jpeg" alt="Photo Birthday Card">
+                <h4>Photo Birthday Card</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Photo Birthday Card')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/birthday-cards/Chart-Photo-Card.jpeg" alt="Chart Photo Card">
+                <h4>Chart Photo Card</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Chart Photo Card')">Order on WhatsApp</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- GIFT HAMPERS -->
+    <div class="product-category" id="hampers">
+        <h3>🎁 Gift Hampers</h3>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="images/gift-hampers/Boy-Hamper.jpeg" alt="Boy Hamper">
+                <h4>Boy Hamper</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Boy Hamper')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/gift-hampers/Girl-Hamper.jpeg" alt="Girl Hamper">
+                <h4>Girl Hamper</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Girl Hamper')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/gift-hampers/Friendship-Hamper.jpeg" alt="Friendship Hamper">
+                <h4>Friendship Hamper</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Friendship Hamper')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/gift-hampers/Anniversary-Hamper.jpeg" alt="Anniversary Hamper">
+                <h4>Anniversary Hamper</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Anniversary Hamper')">Order on WhatsApp</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- HAIR ACCESSORIES -->
+    <div class="product-category" id="hair">
+        <h3>🎀 Hair Accessories</h3>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="images/hair-accessories/Sunflower-Hair-Clip.jpeg" alt="Sunflower Hair Clip">
+                <h4>Sunflower Hair Clip</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Sunflower Hair Clip')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/hair-accessories/Daisy-Hair-Clip.jpeg" alt="Daisy Hair Clip">
+                <h4>Daisy Hair Clip</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Daisy Hair Clip')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/hair-accessories/Flower-Hair-Band.jpeg" alt="Flower Hair Band">
+                <h4>Flower Hair Band</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Flower Hair Band')">Order on WhatsApp</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- POLAROID PHOTO BOUQUETS -->
+    <div class="product-category" id="polaroid">
+        <h3>📸 Polaroid Photo Bouquets</h3>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="images/polaroid-bouquets/Rose-Polaroid.jpeg" alt="Rose Polaroid Bouquet">
+                <h4>Rose Polaroid Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Rose Polaroid Bouquet')">Order on WhatsApp</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/polaroid-bouquets/Wrapped-Polaroid.jpeg" alt="Wrapped Polaroid Bouquet">
+                <h4>Wrapped Polaroid Bouquet</h4>
+                <p class="custom-price">Price on Request<br><small>Depends on your customization</small></p>
+                <button onclick="orderProduct('Wrapped Polaroid Bouquet')">Order on WhatsApp</button>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- REVIEWS -->
+<section class="section reviews-section" id="reviews">
+    <div class="section-heading">
+        <p class="eyebrow">LOVE FROM OUR CUSTOMERS</p>
+        <h2>Customer Reviews 💗</h2>
+        <p>Your kind words mean a lot to us.</p>
+    </div>
+
+    <div class="reviews-list" id="reviewsList">
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <h4>Happy Customer</h4>
+            <p>Beautiful handmade creations made with love! 💗</p>
+        </div>
+    </div>
+
+    <form class="review-form" id="reviewForm">
+        <h3>Share Your Experience</h3>
+
+        <input type="text" id="reviewName" placeholder="Your Name" required>
+
+        <select id="reviewRating" required>
+            <option value="">Select Rating</option>
+            <option value="5">★★★★★ - Excellent</option>
+            <option value="4">★★★★ - Very Good</option>
+            <option value="3">★★★ - Good</option>
+            <option value="2">★★ - Okay</option>
+            <option value="1">★ - Poor</option>
+        </select>
+
+        <textarea id="reviewMessage" placeholder="Write your review..." required></textarea>
+
+        <button type="submit">Submit Review 💗</button>
+    </form>
+</section>
+
+<!-- CUSTOM ORDER -->
+<section class="section custom-section" id="custom-order">
+    <div class="section-heading">
+        <p class="eyebrow">MADE JUST FOR YOU</p>
+        <h2>Custom Order 🎀</h2>
+        <p>Tell us your ideas. Let's create something special!</p>
+    </div>
+
+    <form class="custom-form" id="customOrderForm">
+
+        <label for="customerName">Customer Name</label>
+        <input
+            type="text"
+            id="customerName"
+            placeholder="Enter your name"
+            required
+        >
+
+        <label for="customerPhone">Your WhatsApp Number</label>
+        <input
+            type="tel"
+            id="customerPhone"
+            placeholder="Enter your WhatsApp number"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            required
+        >
+
+        <label for="customerProduct">Select Product</label>
+        <select id="customerProduct" required>
+            <option value="">Choose a product</option>
+            <option>Satin Bouquets</option>
+            <option>Pipe Cleaner Bouquets</option>
+            <option>Keychains</option>
+            <option>Photo Frames</option>
+            <option>Chocolate Bouquets</option>
+            <option>Birthday Cards</option>
+            <option>Gift Hampers</option>
+            <option>Hair Accessories</option>
+            <option>Polaroid Photo Bouquets</option>
+            <option>Other Custom Gift</option>
+        </select>
+
+        <label for="customerDetails">Design Details</label>
+        <textarea
+            id="customerDetails"
+            placeholder="Tell us your colour, design, quantity and other requirements..."
+            required
+        ></textarea>
+
+        <label for="requiredDate">Required Date</label>
+        <input
+            type="date"
+            id="requiredDate"
+            required
+        >
+
+        <button type="submit">Send Custom Order on WhatsApp 💗</button>
+
+    </form>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+    <div class="section-heading">
+        <p class="eyebrow">OUR LITTLE STORY</p>
+        <h2>About The Crafty Corner</h2>
+    </div>
+
+    <p class="about-text">
+        Welcome to The Crafty Corner! 💗
+
+        We create handmade gifts with love, care and creativity.
+        From beautiful bouquets to personalized photo gifts,
+        every creation is made to bring happiness to your special moments.
+
+        Thank you for supporting our small handmade business!
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+    <div class="section-heading">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Contact Us 💌</h2>
+        <p>Have an idea? We would love to create it for you!</p>
+    </div>
+
+    <div class="contact-links">
+        <a href="https://wa.me/918072513815" target="_blank">
+            💬 WhatsApp
+        </a>
+
+        <a href="https://www.instagram.com/thecraftycorner_0312/" target="_blank">
+            📸 Instagram
+        </a>
+    </div>
+
+    <p class="instagram-name">@thecraftycorner_0312</p>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <h3>The Crafty Corner 💗</h3>
+    <p>Little Things, Made with Love.</p>
+    <p>© 2026 The Crafty Corner. All Rights Reserved.</p>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="backToTop" title="Back to Top">↑</button>
+
+</body>
+</html>
