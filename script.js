@@ -24,7 +24,8 @@ document.addEventListener("DOMContentLoaded", function () {
             const phone = document.getElementById("customerPhone").value.trim();
             const product = document.getElementById("customerProduct").value;
             const details = document.getElementById("customerDetails").value.trim();
-            const date = document.getElementById("requiredDate").value;
+            const selectedDate = document.getElementById("requiredDate").value;
+            const date = selectedDate.split("-").reverse().join("-");
 
             if (!name || !phone || !product || !details || !date) {
                 alert("Please fill all the details!");
